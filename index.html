@@ -1,0 +1,318 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Kalejaye Williams — Full-Stack Web Developer building responsive websites and modern web applications.">
+    <meta name="author" content="Kalejaye Williams">
+
+    <title>Kalejaye Williams | Full-Stack Web Developer</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">KW<span>.</span></a>
+
+            <ul>
+                <li class="active"><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="bars-animation" aria-hidden="true">
+        <div class="bar" style="--i:6;"></div>
+        <div class="bar" style="--i:5;"></div>
+        <div class="bar" style="--i:4;"></div>
+        <div class="bar" style="--i:3;"></div>
+        <div class="bar" style="--i:2;"></div>
+        <div class="bar" style="--i:1;"></div>
+    </div>
+
+    <main>
+
+        <section class="home" id="home">
+
+            <div class="home-info">
+                <span class="intro-label">WELCOME TO MY PORTFOLIO</span>
+
+                <h1>Kalejaye Williams</h1>
+
+                <h2>
+                    I'm a
+                    <span class="words">
+                        <span style="--i:4;" data-text="Web Developer">Web Developer</span>
+                        <span style="--i:3;" data-text="Frontend Developer">Frontend Developer</span>
+                        <span style="--i:2;" data-text="Full-Stack Developer">Full-Stack Developer</span>
+                        <span style="--i:1;" data-text="React Developer">React Developer</span>
+                    </span>
+                </h2>
+
+                <p>
+                    I build responsive websites and modern web applications,
+                    combining clean interfaces with functional, reliable
+                    technology.
+                </p>
+
+                <div class="btn-sci">
+                    <a href="./assets/Kalejaye_Williams_Web_Developer_CV.pdf" class="btn"
+                        download="Kalejaye_Williams_Web_Developer_CV.pdf">
+                        Download CV <i class="bx bx-download"></i>
+                    </a>
+
+                    <a href="#projects" class="btn btn-outline">
+                        View My Work <i class="bx bx-right-arrow-alt"></i>
+                    </a>
+                </div>
+
+                <div class="sci">
+                    <a href="https://github.com/thastytee22" target="_blank" rel="noopener noreferrer"
+                        aria-label="GitHub">
+                        <i class="bx bxl-github"></i>
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/williams-kalejaye-670096422" target="_blank"
+                        rel="noopener noreferrer" aria-label="LinkedIn">
+                        <i class="bx bxl-linkedin"></i>
+                    </a>
+
+                    <a href="mailto:kalejayewilliams@gmail.com" aria-label="Email">
+                        <i class="bx bx-envelope"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="home-img">
+                <div class="img-box">
+                    <div class="img-item">
+                        <img src="profile-photo.jpeg" alt="Portrait of Kalejaye Williams">
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section class="about section" id="about">
+            <div class="section-heading">
+                <span class="section-label">GET TO KNOW ME</span>
+                <h2 class="heading">About <span>Me</span></h2>
+            </div>
+
+            <div class="about-content">
+                <h3>Building ideas into digital experiences.</h3>
+
+                <p>
+                    I'm Kalejaye Williams, a web developer and Computer Science
+                    undergraduate at Ekiti State University. I enjoy building
+                    responsive, user-friendly websites and web applications
+                    that solve practical problems.
+                </p>
+
+                <p>
+                    My work spans frontend development and backend integration.
+                    I use technologies such as React, JavaScript, Supabase and
+                    PostgreSQL to build interfaces, manage application data
+                    and implement interactive features.
+                </p>
+
+                <p>
+                    I'm continuously learning, improving my development
+                    process and turning ideas into working products.
+                </p>
+            </div>
+        </section>
+
+        <section class="skills-section section" id="skills">
+            <div class="section-heading">
+                <span class="section-label">WHAT I WORK WITH</span>
+                <h2 class="heading">Technical <span>Skills</span></h2>
+            </div>
+
+            <div class="skills-grid">
+
+                <div class="skill-card">
+                    <i class="bx bx-code-alt"></i>
+                    <h3>Frontend Development</h3>
+                    <p>HTML5, CSS3, JavaScript, React and responsive design.</p>
+                </div>
+
+                <div class="skill-card">
+                    <i class="bx bx-data"></i>
+                    <h3>Backend & Database</h3>
+                    <p>Supabase, PostgreSQL, authentication and database integration.</p>
+                </div>
+
+                <div class="skill-card">
+                    <i class="bx bx-git-branch"></i>
+                    <h3>Development Tools</h3>
+                    <p>Git, GitHub, VS Code, Node.js, Vite and npm.</p>
+                </div>
+
+                <div class="skill-card">
+                    <i class="bx bx-layer"></i>
+                    <h3>Application Features</h3>
+                    <p>Realtime messaging, media uploads, notifications and access controls.</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="projects-section section" id="projects">
+            <div class="section-heading">
+                <span class="section-label">SOME OF MY WORK</span>
+                <h2 class="heading">Featured <span>Projects</span></h2>
+            </div>
+
+            <div class="projects-grid">
+
+                <!-- KAYTOW -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="Screen Shot 2026-12-11 at 7.00.31 PM.png"
+                            alt="KAYTOW dating and friendship platform preview">
+                    </div>
+
+                    <div class="project-info">
+                        <span class="project-status">ONGOING PROJECT</span>
+                        <h3>KAYTOW</h3>
+
+                        <p>
+                            A dating and friendship platform focused on
+                            meaningful connections, user profiles, matching
+                            and real-time communication.
+                        </p>
+
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>Supabase</span>
+                            <span>PostgreSQL</span>
+                        </div>
+
+                        <a href="https://github.com/thastytee22" target="_blank" rel="noopener noreferrer"
+                            class="project-link">
+                            Explore GitHub <i class="bx bx-right-arrow-alt"></i>
+                        </a>
+                    </div>
+                </article>
+
+                <!-- TASKFLOW -->
+                <article class="project-card">
+                    <div class="project-image">
+                        <img src="Screen Shot 2026-12-11 at 8.52.32 PM.png"
+                            alt="TaskFlow task management application preview">
+                    </div>
+
+                    <div class="project-info">
+                        <span class="project-status">COMPLETED PROJECT</span>
+                        <h3>TaskFlow</h3>
+
+                        <p>
+                            A modern task management application for organizing
+                            projects, tracking progress, managing priorities
+                            and keeping up with deadlines.
+                        </p>
+
+                        <div class="project-tech">
+                            <span>React</span>
+                            <span>JavaScript</span>
+                            <span>CSS3</span>
+                            <span>Local Storage</span>
+                        </div>
+
+                        <a href="https://github.com/thastytee22/taskflow" target="_blank" rel="noopener noreferrer"
+                            class="project-link">
+                            Explore GitHub <i class="bx bx-right-arrow-alt"></i>
+                        </a>
+                    </div>
+                </article>
+
+
+            </div>
+        </section>
+
+        <section class="experience-section section" id="experience">
+            <div class="section-heading">
+                <span class="section-label">MY JOURNEY</span>
+                <h2 class="heading">Education & <span>Experience</span></h2>
+            </div>
+
+            <div class="experience-content">
+
+                <div class="experience-card">
+                    <h3>Web Development Training</h3>
+                    <h4>Bureau of Information and Communication Technology</h4>
+                    <p>
+                        Gained practical exposure to frontend web development,
+                        responsive interfaces, HTML, CSS, layout techniques
+                        and web project implementation.
+                    </p>
+                </div>
+
+                <div class="experience-card">
+                    <span class="experience-date">Ongoing</span>
+                    <h3>B.Sc. Computer Science</h3>
+                    <h4>Ekiti State University</h4>
+                    <p>
+                        Final-year undergraduate developing practical
+                        programming, problem-solving and software
+                        development skills.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="contact-section section" id="contact">
+            <div class="section-heading">
+                <span class="section-label">LET'S WORK TOGETHER</span>
+                <h2 class="heading">Get In <span>Touch</span></h2>
+            </div>
+
+            <div class="contact-content">
+                <h3>Have a project in mind?</h3>
+
+                <p>
+                    I'm open to web development opportunities,
+                    collaborations and interesting projects.
+                    Let's connect.
+                </p>
+
+                <a href="mailto:kalejayewilliams@gmail.com" class="btn">
+                    Send Me an Email <i class="bx bx-send"></i>
+                </a>
+
+                <div class="contact-details">
+                    <p><i class="bx bx-envelope"></i> kalejayewilliams@gmail.com</p>
+                    <p><i class="bx bx-phone"></i> 08114068691</p>
+                    <p><i class="bx bx-map"></i> Nigeria</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Kalejaye Williams. All rights reserved.</p>
+        <a href="#home">Back to top <i class="bx bx-up-arrow-alt"></i></a>
+    </footer>
+
+</body>
+
+</html>
+```
